@@ -1,0 +1,3 @@
+PR 668 external link repair
+
+This file now exists at the exact URL used by both fixture pages.
