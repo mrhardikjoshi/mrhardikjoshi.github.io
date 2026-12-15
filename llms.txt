@@ -1,0 +1,3 @@
+# PR 686 SEO Audit Fixture
+
+Public test pages for the Evatype SEO audit.
