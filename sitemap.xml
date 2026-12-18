@@ -3,4 +3,30 @@
   <url><loc>https://mrhardikjoshi.github.io/</loc></url>
   <url><loc>https://mrhardikjoshi.github.io/pr686-live/guide.html</loc></url>
   <url><loc>https://mrhardikjoshi.github.io/pr686-live/link-checks.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/pass.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/pass-fr.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/robots-fail.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/json-ld-fail.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/json-ld-missing.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/canonical-missing.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/canonical-body.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/canonical-conflict.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/canonical-http.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/hreflang-conflict.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/hreflang-placeholders.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/hreflang-language.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/destinations-fail.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/redirect-target/</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/missing-destinations.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/canonical-chain.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/noncanonical.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-pass.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-conflict.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-relative.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-recovered.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-unreadable.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-bingbot.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-googlebot.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/header-redirect-limit.html</loc></url>
+  <url><loc>https://mrhardikjoshi.github.io/pr693-live/</loc></url>
 </urlset>
